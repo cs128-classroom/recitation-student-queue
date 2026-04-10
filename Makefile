@@ -12,7 +12,7 @@ bin/tests: obj/catch_main.o ./tests/tests.cc ./includes/student.hpp ./src/studen
 	$(CXX) $(CXXFLAGS) obj/catch_main.o ./tests/tests.cc ./src/student.cc ./src/student_queue.cc -o $@
 
 obj/catch_main.o: ./tests/catch.cc ./tests/catch.hpp
-	$(CXX) $(CXX_FLAGS) -c ./tests/catch.cc -o $@
+	$(CXX) $(CXXFLAGS) -c ./tests/catch.cc -o $@
 
 .DEFAULT_GOAL := exec
 .PHONY: clean exec tests
